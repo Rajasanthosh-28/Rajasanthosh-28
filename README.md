@@ -108,25 +108,7 @@ A smart governance platform that helps citizens submit complaints and enables of
 
 ---
 
-## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajasanthosh-28&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Rajasanthosh-28&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
-
-</div>
-
----
 
 ## 🎯 Current Goals
 
